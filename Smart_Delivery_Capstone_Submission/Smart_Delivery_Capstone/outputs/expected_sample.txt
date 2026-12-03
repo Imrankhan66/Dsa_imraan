@@ -1,0 +1,1 @@
+Shortest route Warehouse to G: Warehouse -> A -> C -> D -> E -> F -> G\nDistance: 17 km\nExpected delivery order: 102, 104, 101, 106, 103, 105\nRun menu option 7 for validation test results.\n

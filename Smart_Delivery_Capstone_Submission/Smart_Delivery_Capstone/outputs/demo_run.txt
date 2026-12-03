@@ -1,0 +1,81 @@
+
+=======================================================
+       SMART DELIVERY ROUTE OPTIMIZATION
+=======================================================
+1. Show delivery locations and roads
+2. Find shortest route
+3. Show greedy delivery schedule
+4. Add a delivery request
+5. Visualize delivery network
+6. Run performance benchmark
+7. Run validation tests
+8. Exit
+Select option (1-8): Start location: Destination: Shortest route: Warehouse -> A -> C -> D -> E -> F -> G
+Total distance: 17 km
+
+=======================================================
+       SMART DELIVERY ROUTE OPTIMIZATION
+=======================================================
+1. Show delivery locations and roads
+2. Find shortest route
+3. Show greedy delivery schedule
+4. Add a delivery request
+5. Visualize delivery network
+6. Run performance benchmark
+7. Run validation tests
+8. Exit
+Select option (1-8): 
+GREEDY DELIVERY SCHEDULE
+ID | Priority | Deadline | Customer | Destination
+102 | 1 | 12:00 | Diya | D
+104 | 1 | 13:00 | Meera | C
+101 | 2 | 14:00 | Aarav | A
+106 | 2 | 15:00 | Sana | E
+103 | 3 | 17:00 | Kabir | F
+105 | 4 | 19:00 | Reyansh | G
+Rule: priority 1 is most urgent; earlier deadline breaks ties.
+
+=======================================================
+       SMART DELIVERY ROUTE OPTIMIZATION
+=======================================================
+1. Show delivery locations and roads
+2. Find shortest route
+3. Show greedy delivery schedule
+4. Add a delivery request
+5. Visualize delivery network
+6. Run performance benchmark
+7. Run validation tests
+8. Exit
+Select option (1-8): 
+VALIDATION RESULTS
+PASS - Shortest path alternate route
+PASS - Boundary: same start and end
+PASS - Disconnected locations
+PASS - Invalid: unknown location
+PASS - Invalid: negative road distance
+PASS - Invalid: priority below range
+
+6/6 checks passed.
+
+=======================================================
+       SMART DELIVERY ROUTE OPTIMIZATION
+=======================================================
+1. Show delivery locations and roads
+2. Find shortest route
+3. Show greedy delivery schedule
+4. Add a delivery request
+5. Visualize delivery network
+6. Run performance benchmark
+7. Run validation tests
+8. Exit
+Select option (1-8): Thank you. Exiting the system.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
